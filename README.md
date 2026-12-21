@@ -24,27 +24,27 @@ Features
 
 1. Main Interface
 
-![Main Interface 1](screenshots/main interface 1.png)
+![Main Interface 1](screenshots/main%20interface%201.png)
 
-![Main Interface 2](screenshots/main interface 2.png)
+![Main Interface 2](screenshots/main%20interface%202.png)
 
 2. DNA Analysis Results
 
-![Analysis Result 1](screenshots/analysis result 1.png)
+![Analysis Result 1](screenshots/analysis%20result%201.png)
 
-![Analysis Result 2](screenshots/analysis result 2.png)
+![Analysis Result 2](screenshots/analysis%20result%202.png)
 
-![Analysis Result 3](screenshots/analysis result 3.png)
+![Analysis Result 3](screenshots/analysis%20result%203.png)
 
-![Analysis Result 4](screenshots/analysis result 4.png)
+![Analysis Result 4](screenshots/analysis%20result%204.png)
 
  3. Graph Color Customization
 
-![Graph Color Customization](screenshots/graph color customization.png)
+![Graph Color Customization](screenshots/graph%20color%20customization.png)
 
 4. Report Download
 
-![Download Report Feature](screenshots/download_report feature.png)
+![Download Report Feature](screenshots/download_report%20feature.png)
 
 Technologies Used
 
