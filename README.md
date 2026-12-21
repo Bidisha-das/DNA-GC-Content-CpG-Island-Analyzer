@@ -44,7 +44,7 @@ Features
 
 4. Report Download
 
-![Download Report Feature](./screenshots/download_report%20feature%20.png)
+![Download Report Feature](screenshots/download_%20report%20feature%20.png)
 
 Technologies Used
 
