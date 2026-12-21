@@ -2,6 +2,12 @@ DNA GC Content & CpG Island Analyzer 🧬
 
 A Python-based bioinformatics application designed to analyze DNA sequences, calculate nucleotide composition, determine GC and AT content, and identify potential CpG island regions using a sliding-window approach.
 
+🚀 Live Application
+
+Try the DNA GC Content & CpG Island Analyzer here:
+
+[Open DNA Analyzer](https://dna-gc-content-cpg-island-analyzer-vyp25tdaheaotwxgyahujj.streamlit.app/)
+
 Features
 
 - DNA sequence input and validation.
