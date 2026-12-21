@@ -20,6 +20,32 @@ Features
 - Customizable graph colours.
 - Downloadable ZIP report containing analysis data, graphs, DNA sequence, and detected regions.
 
+ 📸 Application Screenshots
+
+1. Main Interface
+
+![Main Interface 1](screenshots/main interface 1.png)
+
+![Main Interface 2](screenshots/main interface 2.png)
+
+2. DNA Analysis Results
+
+![Analysis Result 1](screenshots/analysis result 1.png)
+
+![Analysis Result 2](screenshots/analysis result 2.png)
+
+![Analysis Result 3](screenshots/analysis result 3.png)
+
+![Analysis Result 4](screenshots/analysis result 4.png)
+
+ 3. Graph Color Customization
+
+![Graph Color Customization](screenshots/graph color customization.png)
+
+4. Report Download
+
+![Download Report Feature](screenshots/download_report feature.png)
+
 Technologies Used
 
 - Python
